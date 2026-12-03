@@ -24,6 +24,7 @@ const SITE_NAME = 'AI Law Librarians';
 const SKIP = new Set([
   'ghost-in-the-machine', // guest post by Debbie Ginsberg, published under my account
   'announcing-the-ai-law-librarians-prompt-library', // group-resource announcement
+  'california-emerges-as-the-leader-in-regulating-attorneys-use-of-generative-artificial-intelligence', // guest post by Jackie McCloud, published under my account
 ]);
 /** Hosts of this site; links to them become root-relative. */
 const OWN_HOSTS = new Set(['rlfordon.github.io', 'rebeccafordon.com']);
