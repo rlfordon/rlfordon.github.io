@@ -3,8 +3,10 @@ authors:
   - name: Kevin D. Ashley
 publisher: Cambridge University Press
 date: "2017"
+pages: 446
 kind: monograph
 access: purchase
+price: "$63 ebook"
 url: https://www.cambridge.org/core/books/artificial-intelligence-and-legal-analytics/E7D705EEF392501A1DB180645917E7E0
 audience: [faculty, jd-students]
 description: >
@@ -37,4 +39,4 @@ contents:
     topics: [computational-law-and-analytics]
 contentsSource: https://www.cambridge.org/core/books/artificial-intelligence-and-legal-analytics/E7D705EEF392501A1DB180645917E7E0
 added: 2026-08-14
-verified: 2026-09-05
+verified: 2026-12-01

@@ -3,6 +3,7 @@ publisher: LexisNexis
 kind: treatise
 access: subscription
 via: Lexis+
+price: "$449"
 url: https://store.lexisnexis.com/en-us/products/artificial-intelligence-law-litigation-grpsku02987.html
 audience: [practitioners, faculty]
 description: >
@@ -51,4 +52,4 @@ contents:
     topics: [ai-personhood, patents-and-trade-secrets]
 contentsSource: https://store.lexisnexis.com/en-us/products/artificial-intelligence-law-litigation-grpsku02987.html
 added: 2026-08-14
-verified: 2026-09-05
+verified: 2026-12-01

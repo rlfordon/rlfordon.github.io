@@ -6,8 +6,10 @@ authors:
 edited: true
 publisher: Cambridge University Press
 date: "2021"
+pages: 524
 kind: monograph
 access: purchase
+price: "$224 ebook"
 url: https://www.cambridge.org/core/books/legal-informatics/37956B00CC40F2803B77A164CD970757
 audience: [faculty, jd-students]
 description: >
@@ -117,4 +119,4 @@ contents:
     topics: [in-house-and-compliance]
 contentsSource: https://www.cambridge.org/core/books/legal-informatics/37956B00CC40F2803B77A164CD970757
 added: 2026-08-14
-verified: 2026-09-05
+verified: 2026-12-01
