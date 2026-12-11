@@ -6,10 +6,7 @@ date: "2025"
 kind: treatise
 access: subscription
 via: Lexis+
-url: https://store.lexisnexis.com/en-us/products/arkfeld-on-artificial-intelligence-and-the-practice-of-law.html
-links:
-  - label: Open in Lexis+ (subscription)
-    url: https://plus.lexis.com/api/permalink/bc2cb5ba-5b24-4cdf-82e1-73fb69f20741/?context=1530671
+url: https://plus.lexis.com/api/permalink/bc2cb5ba-5b24-4cdf-82e1-73fb69f20741/?context=1530671
 audience: [practitioners, faculty]
 description: >
   Practitioner treatise on AI in legal practice, available on Lexis+.
@@ -32,6 +29,5 @@ contents:
     topics: [ediscovery-and-document-review]
   - title: "Summary and Conclusion: Embracing the AI Revolution in Legal Practice and Its Future"
     topics: [careers-and-licensure]
-contentsSource: https://store.lexisnexis.com/en-us/products/arkfeld-on-artificial-intelligence-and-the-practice-of-law.html
 added: 2026-08-14
 verified: 2026-09-05

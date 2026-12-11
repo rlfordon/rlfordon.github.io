@@ -6,14 +6,16 @@ publisher: Duke Center for the Study of the Public Domain
 date: "2026"
 kind: open-casebook
 access: open
-url: https://web.law.duke.edu/cspd/openip/
+url: https://cspd.law.duke.edu/openip/
 links:
-  - label: Full casebook
-    url: https://web.law.duke.edu/cspd/casebook/
+  - label: 2026 Supplement (PDF)
+    url: https://law.duke.edu/centers/cspd/2026supplement.pdf
+  - label: Full casebook, chapter by chapter
+    url: https://cspd.law.duke.edu/openip/casebook/
 audience: [jd-students]
 topics: [copyright-and-training-data, patents-and-trade-secrets]
 description: >
   Supplement to the open IP casebook. Chapters on generative AI and copyright, fair use for model
   training, and patentability, built on primary sources.
 added: 2026-08-14
-verified: 2026-09-05
+verified: 2026-12-11

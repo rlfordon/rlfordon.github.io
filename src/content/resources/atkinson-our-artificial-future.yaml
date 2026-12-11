@@ -1,0 +1,68 @@
+title: "Our Artificial Future: What Generative AI Means for Law and Society"
+authors:
+  - name: David Atkinson
+publisher: Cambridge University Press
+date: 2026-08
+pages: 338
+isbn: "9781009719605"
+kind: monograph
+access: purchase
+price: "$38 ebook"
+url: https://www.cambridge.org/core/books/our-artificial-future/C2AED5B20A86EC769C4FEE61E81F1203
+audience: [general, faculty, jd-students]
+description: >
+  A critique of how generative AI companies build on unauthorized works and press for exceptions in
+  copyright, contract, and free speech law, written by a former AI industry insider. Explains how the
+  technology is made and measured, then works through the legal doctrines and the societal effects,
+  with the aim of building AI literacy.
+contents:
+  - title: "Overview"
+    note: "Part I, Understanding GenAI."
+    topics: [ai-fundamentals]
+  - title: "Why GenAI Is Made"
+    topics: [ai-fundamentals]
+  - title: "How GenAI Is Made"
+    topics: [how-llms-work]
+  - title: "How GenAI Is Measured"
+    topics: [how-llms-work, accuracy-and-verification]
+  - title: "Web Scraping"
+    note: "Part II, An Overview of Key Concepts."
+    topics: [copyright-and-training-data]
+  - title: "The AI Race"
+  - title: "\"GenAIuflecting\""
+  - title: "The Illusion of Democratization"
+  - title: "Automation Bias"
+    topics: [accuracy-and-verification]
+  - title: "Anthropomorphizing"
+  - title: "An Introduction to Copyright Law"
+    note: "Part III, Legal."
+    topics: [copyright-and-training-data]
+  - title: "Copyright Law and GenAI Exceptionalism"
+    topics: [copyright-and-training-data]
+  - title: "An Introduction to the First Amendment"
+  - title: "The First Amendment and GenAI Exceptionalism"
+  - title: "Contract Law and Websites"
+  - title: "Contract Law and GenAI Exceptionalism"
+  - title: "Licensing for GenAI"
+    topics: [copyright-and-training-data]
+  - title: "Tort Law"
+    topics: [liability-and-torts]
+  - title: "Property, Exclusion, and Trespass"
+  - title: "The Economics of the Internet"
+    note: "Part IV, Societal Implications."
+  - title: "Oligopolies"
+    topics: [consumer-protection-and-competition]
+  - title: "Environmental Impact"
+  - title: "GenAI in Education"
+    topics: [teaching-with-ai]
+  - title: "Education and Democracy"
+    topics: [teaching-with-ai]
+  - title: "Human Autonomy"
+    note: "Part V, Looking Further Ahead."
+  - title: "Artificial General Intelligence"
+    topics: [ai-safety-and-agi]
+  - title: "Frameworks for Thinking about GenAI"
+    note: "Part VI, What to Do about It."
+contentsSource: https://www.cambridge.org/core/books/our-artificial-future/C2AED5B20A86EC769C4FEE61E81F1203
+added: 2026-12-11
+verified: 2026-12-11

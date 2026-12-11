@@ -1,0 +1,36 @@
+title: "The Oxford Handbook of the Foundations and Regulation of Generative AI"
+authors:
+  - name: Philipp Hacker
+  - name: Andreas Engel
+  - name: Sarah Hammer
+  - name: Brent Mittelstadt
+edited: true
+publisher: Oxford University Press
+date: 2026-08-25
+isbn: "9780198940272"
+kind: reference
+access: subscription
+via: Oxford Handbooks Online
+url: https://academic.oup.com/edited-volume/59908
+audience: [faculty, practitioners]
+topics:
+  - how-llms-work
+  - prompting
+  - ai-agents
+  - ai-regulation
+  - ai-governance-and-risk-management
+  - copyright-and-training-data
+  - patents-and-trade-secrets
+  - liability-and-torts
+  - international-and-comparative
+  - ai-safety-and-agi
+description: >
+  Forty-five chapters on the technical, legal, and societal sides of generative AI, in five sections:
+  foundations (how the models work, prompting, interpretability, agentic AI safety, legal benchmarks,
+  detecting AI-generated content); regulatory challenges (rule of law, frontier AI, liability for
+  AI-generated speech, copyright, patents); applications in finance, health, law, education, and
+  arbitration; and country chapters on Australia, Brazil, the US and Canada, China, the EU, India,
+  Singapore, and the UK. Chapters were published online through 2025; the print edition followed in
+  August 2026.
+added: 2026-12-11
+verified: 2026-12-11

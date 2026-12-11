@@ -1,0 +1,33 @@
+title: "Agentic AI in Law and Finance: What They Are, How to Design Them, and How to Govern Them"
+authors:
+  - name: Michael J. Bommarito II
+  - name: Daniel Martin Katz
+  - name: Jillian Bommarito
+date: "2025"
+pages: 253
+kind: textbook
+access: open
+license: CC BY 4.0
+url: https://ai4lf.com/books/agentic-ai
+links:
+  - label: Paperback (Amazon)
+    url: https://www.amazon.com/dp/B0GH8NXCPZ
+audience: [jd-students, non-jd-students, practitioners]
+description: >
+  Book 1 of the open AI for Law and Finance series, now collected as a single volume and sold in
+  paperback as well as free to read online. A guide to understanding, designing, and governing AI
+  agents in high-stakes professional settings. Each chapter was first released as an SSRN working
+  paper (November and December 2025).
+contents:
+  - title: "What Is an Agent?"
+    note: "A framework for evaluating agents, drawn from agency scholarship across eight disciplines."
+    topics: [ai-agents]
+  - title: "How to Design an Agent"
+    note: "Ten design questions, from triggers and perception to memory, planning, and escalation."
+    topics: [ai-agents]
+  - title: "How to Govern an Agent"
+    note: "A governance framework scaled to risk, for regulated industries."
+    topics: [ai-agents, ai-governance-and-risk-management]
+contentsSource: https://ai4lf.com/books/agentic-ai
+added: 2026-12-11
+verified: 2026-12-11

@@ -11,12 +11,13 @@ intro: >
   the match was found. The filters narrow by how a title can be obtained and what kind of book it is.
   Titles marked Subscription are in the West Academic Study Aids package many law libraries license.
   Prices and dates are as of the last check.
-updated: 2026-11-06
+updated: 2026-12-11
 items:
   - ref: rich-ai-and-the-law
   - ref: martin-generative-ai-and-the-delivery-of-legal-services
   - ref: munsterman-genai-in-legal-education
   - ref: bommarito-katz-ai-for-law-and-finance
+  - ref: bommarito-katz-agentic-ai-in-law-and-finance
   - ref: sag-ai-policy-primer-for-students
   - ref: pavuluri-teaching-ai-augmented-legal-research
   - ref: duke-open-ip-casebook-2026-supplement
@@ -70,3 +71,7 @@ items:
   - ref: menon-reyes-future-of-justice
   - ref: determann-field-guide-to-ai-law
   - ref: becher-alarie-superjustice
+  - ref: atkinson-our-artificial-future
+  - ref: susskind-future-of-law-2nd-edition
+  - ref: hacker-oxford-handbook-generative-ai
+  - ref: guthrie-future-proof

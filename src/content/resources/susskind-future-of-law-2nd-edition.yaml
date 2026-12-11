@@ -1,0 +1,39 @@
+title: "The Future of Law: Reflections and Predictions, Second Edition"
+authors:
+  - name: Richard Susskind
+publisher: Oxford University Press
+date: 2026-12-10
+pages: 336
+isbn: "9780197919088"
+kind: monograph
+access: purchase
+price: "$25 paperback; $60 hardcover; $25 ebook"
+url: https://global.oup.com/academic/product/the-future-of-law-9780197919088
+audience: [practitioners, faculty, general]
+description: >
+  Thirtieth-anniversary edition of Susskind's 1996 book on how information technology would reshape
+  legal practice and justice. Reprints the original text unaltered, adds new commentary on each
+  chapter, and includes a new restatement of the author's views on AI's impact on law.
+contents:
+  - title: "Introduction"
+  - title: "A Law Unto Itself"
+    note: "Part One, The Theory."
+  - title: "The Advance of IT"
+    topics: [ai-fundamentals]
+  - title: "Law as Information"
+  - title: "Enabling Techniques"
+    note: "Part Two, The Technologies."
+    topics: [tools-and-platforms]
+  - title: "Leading Applications"
+    topics: [tools-and-platforms]
+  - title: "Case-Studies"
+    note: "Part Three, The Practicalities."
+    topics: [law-firm-business]
+  - title: "Critical Success Factors"
+    topics: [law-firm-business]
+  - title: "Law's Future"
+    note: "Part Four, The Vision."
+    topics: [law-firm-business, access-to-justice, careers-and-licensure]
+contentsSource: https://global.oup.com/academic/product/the-future-of-law-9780197919088
+added: 2026-12-11
+verified: 2026-12-11
