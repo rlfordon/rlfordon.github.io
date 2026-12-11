@@ -5,11 +5,10 @@ authors:
   - name: Michael F. Ryan
 publisher: LexisNexis Matthew Bender
 date: 2026-11-09
-status: forthcoming
 isbn: "9781663377562"
 kind: practitioner-book
 access: purchase
-price: "$299 print or ebook"
+price: "$299 print; $299 ebook (pre-order)"
 url: https://store.lexisnexis.com/en-us/products/artificial-intelligence-and-technology-in-the-workplace.html
 audience: [practitioners]
 description: >
@@ -49,4 +48,4 @@ contents:
     topics: [ai-governance-and-risk-management, ai-regulation, employment-and-labor]
 contentsSource: https://store.lexisnexis.com/en-us/products/artificial-intelligence-and-technology-in-the-workplace.html
 added: 2026-11-06
-verified: 2026-11-06
+verified: 2026-12-11

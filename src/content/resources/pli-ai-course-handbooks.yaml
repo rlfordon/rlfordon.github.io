@@ -1,15 +1,19 @@
 title: "PLI Course Handbooks on AI"
 publisher: Practising Law Institute
-date: "2025"
+date: "2026"
 kind: practitioner-book
 access: subscription
 via: PLI Plus
-url: https://plus.pli.edu/
+price: "$150 digital (AI Governance 2026)"
+url: https://www.pli.edu/product/459725
+links:
+  - label: PLI PLUS (subscription)
+    url: https://plus.pli.edu/
 audience: [practitioners]
-topics: [ai-regulation, professional-responsibility]
+topics: [ai-regulation, ai-governance-and-risk-management, professional-responsibility]
 description: >
-  Course handbooks accompanying PLI programs, including Artificial Intelligence Law 2026,
+  Course handbooks accompanying PLI programs, including AI Governance 2026, Artificial Intelligence Law 2026,
   Artificial Intelligence and Law Practice 2025, and Artificial Intelligence and Privacy 2025.
   Heavy on primary sources and program materials.
 added: 2026-08-14
-verified: 2026-08-14
+verified: 2026-12-11
