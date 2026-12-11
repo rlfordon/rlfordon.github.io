@@ -21,7 +21,7 @@ Updated: 2026-12-11
 - Custom domain rebeccafordon.com (not attached to the site; no public/CNAME)
 
 ## Recently done
-- 2026-12-11: Merged the December book-guide fixes (PR #8). Added Agentic AI in Law and Finance, Atkinson's Our Artificial Future, Susskind's The Future of Law 2nd ed., the Oxford Handbook of the Foundations and Regulation of Generative AI, and Guthrie's Future Proof. Arkfeld now links straight to Lexis+ (dead store page dropped); PLI handbooks now point to PLI Plus; Duke open IP links moved to cspd.law.duke.edu. Rebecca confirmed Susskind prices and the Agentic AI paperback price ($19.99) on 2026-12-11. Still open: Guthrie date, price and pages (ABA site down 2026-12-11; retry),.
+- 2026-12-11: Merged the December book-guide fixes (PR #8). Added Agentic AI in Law and Finance, Atkinson's Our Artificial Future, Susskind's The Future of Law 2nd ed., the Oxford Handbook of the Foundations and Regulation of Generative AI, and Guthrie's Future Proof. Arkfeld now links straight to Lexis+ (dead store page dropped); PLI handbooks now point to the AI Governance 2026 handbook page (item 459725); Duke open IP links moved to cspd.law.duke.edu. Rebecca confirmed Susskind prices and the Agentic AI paperback price ($19.99) on 2026-12-11. Still open: Guthrie date, price and pages (ABA site down 2026-12-11; retry).
 - 2026-12-03: Took down the October 12 guest post by Jackie McCloud (California generative AI regulation) and added it to the sync SKIP list
 - 2026-12-03: Deleted stale branches claude/book-guide-check-2026-09 (414df26), -10 (dd404f4), and -11 (ca0180a, merged as #6); main already had newer values for every record the first two touched
 - 2026-12-03: Local main fast-forwarded to origin/main
